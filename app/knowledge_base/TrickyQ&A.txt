@@ -1,0 +1,199 @@
+1. Is HTTPS always safe?
+
+No — attackers can still create fake HTTPS websites.
+
+2. Can strong passwords still be hacked?
+
+Yes — through data breaches or password-cracking tools.
+
+3. Does antivirus stop all threats?
+
+No — new malware appears daily and may bypass detection.
+
+4. Is incognito mode fully private?
+
+No — your ISP, employer, or websites can still track you.
+
+5. Can MFA be bypassed?
+
+Yes — attackers use techniques like MFA fatigue or SIM swapping.
+
+6. Is deleting a file enough to remove it?
+
+No — deleted files can often be recovered from storage.
+
+7. Can a PDF contain malware?
+
+Yes — PDFs can embed malicious scripts or files.
+
+8. Are Mac devices immune to viruses?
+
+No — Macs are targeted less but still vulnerable.
+
+9. Can someone hack you through Wi-Fi?
+
+Yes — weak Wi-Fi passwords allow attackers to access your network.
+
+10. Can USB drives carry malware?
+
+Yes — infected USBs can run harmful code automatically.
+
+11. Is a long password always secure?
+
+Not always — predictable long passwords are still weak.
+
+12. Can social media posts reveal security answers?
+
+Yes — personal info can match password recovery questions.
+
+13. Can your phone be hacked without clicking anything?
+
+Yes — some attacks exploit zero-click vulnerabilities.
+
+14. Is public charging (USB ports) safe?
+
+No — “juice-jacking” can install malware or steal data.
+
+15. Can screenshots leak private data?
+
+Yes — they can capture sensitive info unintentionally.
+
+16. Can ransomware spread without email?
+
+Yes — it can spread through networks or infected USBs.
+
+17. Is a VPN 100% safe?
+
+No — VPNs protect traffic but can’t stop malware or scams.
+
+18. Can your camera be hacked?
+
+Yes — malware can activate cameras without permission.
+
+19. Is biometric login unbreakable?
+
+No — fingerprints and faces can be copied or faked.
+
+20. Can apps listen to you?
+
+Yes — some apps misuse microphone permissions.
+
+21. Does deleting browser history protect privacy?
+
+No — deep tracking data still remains elsewhere.
+
+22. Can someone clone your SIM card?
+
+Yes — SIM swapping gives attackers access to SMS codes.
+
+23. Can QR codes be malicious?
+
+Yes — they can redirect to harmful websites.
+
+24. Can hackers track your location?
+
+Yes — through apps, Wi-Fi, IP addresses, or GPS.
+
+25. Does strong Wi-Fi signal mean secure Wi-Fi?
+
+No — signal strength doesn’t relate to security.
+
+26. Can images contain malware?
+
+Yes — image metadata or payloads can hide malicious code.
+
+27. Is a password manager 100% safe?
+
+No — it’s safer than memory, but breaches are still possible.
+
+28. Can phishing come from a known contact?
+
+Yes — attackers often hijack real accounts to send scams.
+
+29. Can an unlocked phone auto-install malware?
+
+Yes — malicious apps can install silently on compromised devices.
+
+30. Are smart home devices hackable?
+
+Yes — weak or default passwords make them easy targets.
+
+31. Can someone steal your fingerprint data?
+
+Yes — biometric data can be copied from surfaces or photos.
+
+32. Can old software versions be dangerous?
+
+Yes — outdated software contains unpatched vulnerabilities.
+
+33. Is cloud storage always encrypted?
+
+No — some services don’t encrypt data end-to-end.
+
+34. Can weak Wi-Fi passwords be cracked?
+
+Yes — attackers use tools to guess or brute-force them.
+
+35. Do hackers use AI?
+
+Yes — AI helps them automate attacks and crack passwords faster.
+
+36. Can malware work without internet?
+
+Yes — many malware types operate completely offline.
+
+37. Can deleted emails be recovered?
+
+Yes — email servers often store copies for long periods.
+
+38. Can safe-looking links redirect to danger?
+
+Yes — attackers use URL masking and hidden redirects.
+
+39. Can phishing appear as company alerts?
+
+Yes — spoofed messages often imitate trusted brands.
+
+40. Can Bluetooth be hacked?
+
+Yes — insecure Bluetooth can be exploited from close range.
+
+41. Is SMS authentication always safe?
+
+No — attackers can intercept messages through SIM swapping.
+
+42. Can old passwords be guessed using AI tools?
+
+Yes — AI speeds up cracking by predicting patterns.
+
+43. Are software cracks unsafe?
+
+Yes — cracks often include hidden malware.
+
+44. Can your IP address reveal identity?
+
+Yes — it can show your location and track your activity.
+
+45. Can malware run only in memory?
+
+Yes — fileless malware lives in RAM and avoids detection.
+
+46. Can fake Wi-Fi networks look real?
+
+Yes — hackers create identical hotspots to steal data.
+
+47. Is two-step verification the same as two passwords?
+
+No — it uses different types of authentication, not two passwords.
+
+48. Can browser extensions be malicious?
+
+Yes — some extensions steal data or inject ads.
+
+49. Can cyberattacks happen without user interaction?
+
+Yes — many attacks exploit system vulnerabilities directly.
+
+50. Is “too good to be true” usually a scam?
+
+Yes — scammers use tempting offers to lure victims.

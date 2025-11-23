@@ -1,0 +1,608 @@
+[
+  {
+    "id": "faq_001",
+    "topic": "Phishing & Smishing",
+    "question": "What are the warning signs of a phishing email?",
+    "answer": "[To be populated from KB retrieval for: What are the warning signs of a phishing email?]",
+    "sources": [
+      "NCSC"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "warning",
+      "signs",
+      "phishing",
+      "email"
+    ]
+  },
+  {
+    "id": "faq_002",
+    "topic": "Phishing & Smishing",
+    "question": "How can I identify a smishing attack?",
+    "answer": "[To be populated from KB retrieval for: How can I identify a smishing attack?]",
+    "sources": [
+      "NCSC"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "identify",
+      "smishing",
+      "attack"
+    ]
+  },
+  {
+    "id": "faq_003",
+    "topic": "Phishing & Smishing",
+    "question": "What should I do if I receive a suspicious email?",
+    "answer": "[To be populated from KB retrieval for: What should I do if I receive a suspicious email?]",
+    "sources": [
+      "NCSC"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "receive",
+      "suspicious",
+      "email"
+    ]
+  },
+  {
+    "id": "faq_004",
+    "topic": "Phishing & Smishing",
+    "question": "How do I report a phishing attempt?",
+    "answer": "[To be populated from KB retrieval for: How do I report a phishing attempt?]",
+    "sources": [
+      "NCSC"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "report",
+      "phishing",
+      "attempt"
+    ]
+  },
+  {
+    "id": "faq_005",
+    "topic": "Phishing & Smishing",
+    "question": "What is spear phishing?",
+    "answer": "[To be populated from KB retrieval for: What is spear phishing?]",
+    "sources": [
+      "NCSC"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "spear",
+      "phishing"
+    ]
+  },
+  {
+    "id": "faq_006",
+    "topic": "Phishing & Smishing",
+    "question": "How can I verify if an email is legitimate?",
+    "answer": "[To be populated from KB retrieval for: How can I verify if an email is legitimate?]",
+    "sources": [
+      "NCSC"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "verify",
+      "email",
+      "legitimate"
+    ]
+  },
+  {
+    "id": "faq_007",
+    "topic": "Phishing & Smishing",
+    "question": "What are common phishing tactics?",
+    "answer": "[To be populated from KB retrieval for: What are common phishing tactics?]",
+    "sources": [
+      "NCSC"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "common",
+      "phishing",
+      "tactics"
+    ]
+  },
+  {
+    "id": "faq_008",
+    "topic": "Phishing & Smishing",
+    "question": "How does vishing differ from phishing?",
+    "answer": "[To be populated from KB retrieval for: How does vishing differ from phishing?]",
+    "sources": [
+      "NCSC"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "vishing",
+      "differ",
+      "from",
+      "phishing"
+    ]
+  },
+  {
+    "id": "faq_009",
+    "topic": "Ransomware",
+    "question": "What is ransomware?",
+    "answer": "[To be populated from KB retrieval for: What is ransomware?]",
+    "sources": [
+      "NCSC"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "ransomware"
+    ]
+  },
+  {
+    "id": "faq_010",
+    "topic": "Ransomware",
+    "question": "How can I protect against ransomware attacks?",
+    "answer": "[To be populated from KB retrieval for: How can I protect against ransomware attacks?]",
+    "sources": [
+      "NCSC"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "protect",
+      "against",
+      "ransomware",
+      "attacks"
+    ]
+  },
+  {
+    "id": "faq_011",
+    "topic": "Ransomware",
+    "question": "What should I do if my system is infected with ransomware?",
+    "answer": "[To be populated from KB retrieval for: What should I do if my system is infected with ransomware?]",
+    "sources": [
+      "NCSC"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "system",
+      "infected",
+      "with",
+      "ransomware"
+    ]
+  },
+  {
+    "id": "faq_012",
+    "topic": "Ransomware",
+    "question": "Should I pay the ransom?",
+    "answer": "[To be populated from KB retrieval for: Should I pay the ransom?]",
+    "sources": [
+      "NCSC"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "ransom"
+    ]
+  },
+  {
+    "id": "faq_013",
+    "topic": "Ransomware",
+    "question": "How does ransomware spread?",
+    "answer": "[To be populated from KB retrieval for: How does ransomware spread?]",
+    "sources": [
+      "NCSC"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "ransomware",
+      "spread"
+    ]
+  },
+  {
+    "id": "faq_014",
+    "topic": "Ransomware",
+    "question": "What are the best backup practices to prevent data loss from ransomware?",
+    "answer": "[To be populated from KB retrieval for: What are the best backup practices to prevent data loss from ransomware?]",
+    "sources": [
+      "NCSC"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "best",
+      "backup",
+      "practices",
+      "prevent",
+      "data"
+    ]
+  },
+  {
+    "id": "faq_015",
+    "topic": "Password Security",
+    "question": "What makes a strong password?",
+    "answer": "[To be populated from KB retrieval for: What makes a strong password?]",
+    "sources": [
+      "NCSC"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "makes",
+      "strong",
+      "password"
+    ]
+  },
+  {
+    "id": "faq_016",
+    "topic": "Password Security",
+    "question": "How long should my password be?",
+    "answer": "[To be populated from KB retrieval for: How long should my password be?]",
+    "sources": [
+      "NCSC"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "long",
+      "password"
+    ]
+  },
+  {
+    "id": "faq_017",
+    "topic": "Password Security",
+    "question": "Should I use a password manager?",
+    "answer": "[To be populated from KB retrieval for: Should I use a password manager?]",
+    "sources": [
+      "NCSC"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "password",
+      "manager"
+    ]
+  },
+  {
+    "id": "faq_018",
+    "topic": "Password Security",
+    "question": "How often should I change my passwords?",
+    "answer": "[To be populated from KB retrieval for: How often should I change my passwords?]",
+    "sources": [
+      "NCSC"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "often",
+      "change",
+      "passwords"
+    ]
+  },
+  {
+    "id": "faq_019",
+    "topic": "Password Security",
+    "question": "Is it safe to reuse passwords?",
+    "answer": "[To be populated from KB retrieval for: Is it safe to reuse passwords?]",
+    "sources": [
+      "NCSC"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "safe",
+      "reuse",
+      "passwords"
+    ]
+  },
+  {
+    "id": "faq_020",
+    "topic": "Password Security",
+    "question": "What is password spraying?",
+    "answer": "[To be populated from KB retrieval for: What is password spraying?]",
+    "sources": [
+      "NCSC"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "password",
+      "spraying"
+    ]
+  },
+  {
+    "id": "faq_021",
+    "topic": "Multi-Factor Authentication",
+    "question": "What is multi-factor authentication (MFA)?",
+    "answer": "[To be populated from KB retrieval for: What is multi-factor authentication (MFA)?]",
+    "sources": [
+      "CISA"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "multi",
+      "factor",
+      "authentication"
+    ]
+  },
+  {
+    "id": "faq_022",
+    "topic": "Multi-Factor Authentication",
+    "question": "Why should I use MFA?",
+    "answer": "[To be populated from KB retrieval for: Why should I use MFA?]",
+    "sources": [
+      "CISA"
+    ],
+    "difficulty": "Beginner",
+    "keywords": []
+  },
+  {
+    "id": "faq_023",
+    "topic": "Multi-Factor Authentication",
+    "question": "What are the different types of MFA?",
+    "answer": "[To be populated from KB retrieval for: What are the different types of MFA?]",
+    "sources": [
+      "CISA"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "different",
+      "types"
+    ]
+  },
+  {
+    "id": "faq_024",
+    "topic": "Multi-Factor Authentication",
+    "question": "Is SMS-based MFA secure?",
+    "answer": "[To be populated from KB retrieval for: Is SMS-based MFA secure?]",
+    "sources": [
+      "CISA"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "based",
+      "secure"
+    ]
+  },
+  {
+    "id": "faq_025",
+    "topic": "Multi-Factor Authentication",
+    "question": "How do I set up MFA?",
+    "answer": "[To be populated from KB retrieval for: How do I set up MFA?]",
+    "sources": [
+      "CISA"
+    ],
+    "difficulty": "Beginner",
+    "keywords": []
+  },
+  {
+    "id": "faq_026",
+    "topic": "Data Breach Reporting",
+    "question": "When must I report a data breach?",
+    "answer": "[To be populated from KB retrieval for: When must I report a data breach?]",
+    "sources": [
+      "ICO"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "must",
+      "report",
+      "data",
+      "breach"
+    ]
+  },
+  {
+    "id": "faq_027",
+    "topic": "Data Breach Reporting",
+    "question": "What is the 72-hour rule under GDPR?",
+    "answer": "[To be populated from KB retrieval for: What is the 72-hour rule under GDPR?]",
+    "sources": [
+      "ICO"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "hour",
+      "rule",
+      "under",
+      "gdpr"
+    ]
+  },
+  {
+    "id": "faq_028",
+    "topic": "Data Breach Reporting",
+    "question": "Who should I notify about a data breach?",
+    "answer": "[To be populated from KB retrieval for: Who should I notify about a data breach?]",
+    "sources": [
+      "ICO"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "notify",
+      "about",
+      "data",
+      "breach"
+    ]
+  },
+  {
+    "id": "faq_029",
+    "topic": "Data Breach Reporting",
+    "question": "What information must be included in a breach report?",
+    "answer": "[To be populated from KB retrieval for: What information must be included in a breach report?]",
+    "sources": [
+      "ICO"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "information",
+      "must",
+      "included",
+      "breach",
+      "report"
+    ]
+  },
+  {
+    "id": "faq_030",
+    "topic": "GDPR Security Outcomes",
+    "question": "What are the GDPR security principles?",
+    "answer": "[To be populated from KB retrieval for: What are the GDPR security principles?]",
+    "sources": [
+      "NCSC + ICO"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "gdpr",
+      "security",
+      "principles"
+    ]
+  },
+  {
+    "id": "faq_031",
+    "topic": "GDPR Security Outcomes",
+    "question": "How does GDPR affect cybersecurity practices?",
+    "answer": "[To be populated from KB retrieval for: How does GDPR affect cybersecurity practices?]",
+    "sources": [
+      "NCSC + ICO"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "gdpr",
+      "affect",
+      "cybersecurity",
+      "practices"
+    ]
+  },
+  {
+    "id": "faq_032",
+    "topic": "GDPR Security Outcomes",
+    "question": "What is data protection by design?",
+    "answer": "[To be populated from KB retrieval for: What is data protection by design?]",
+    "sources": [
+      "NCSC + ICO"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "data",
+      "protection",
+      "design"
+    ]
+  },
+  {
+    "id": "faq_033",
+    "topic": "Data Minimisation & Accountability",
+    "question": "What is data minimisation?",
+    "answer": "[To be populated from KB retrieval for: What is data minimisation?]",
+    "sources": [
+      "ICO"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "data",
+      "minimisation"
+    ]
+  },
+  {
+    "id": "faq_034",
+    "topic": "Data Minimisation & Accountability",
+    "question": "How can I implement data minimisation?",
+    "answer": "[To be populated from KB retrieval for: How can I implement data minimisation?]",
+    "sources": [
+      "ICO"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "implement",
+      "data",
+      "minimisation"
+    ]
+  },
+  {
+    "id": "faq_035",
+    "topic": "Data Minimisation & Accountability",
+    "question": "What does accountability mean under GDPR?",
+    "answer": "[To be populated from KB retrieval for: What does accountability mean under GDPR?]",
+    "sources": [
+      "ICO"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "accountability",
+      "mean",
+      "under",
+      "gdpr"
+    ]
+  },
+  {
+    "id": "faq_036",
+    "topic": "Shadow IT",
+    "question": "What is shadow IT?",
+    "answer": "[To be populated from KB retrieval for: What is shadow IT?]",
+    "sources": [
+      "ENISA"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "shadow"
+    ]
+  },
+  {
+    "id": "faq_037",
+    "topic": "Shadow IT",
+    "question": "What are the risks of shadow IT?",
+    "answer": "[To be populated from KB retrieval for: What are the risks of shadow IT?]",
+    "sources": [
+      "ENISA"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "risks",
+      "shadow"
+    ]
+  },
+  {
+    "id": "faq_038",
+    "topic": "Shadow IT",
+    "question": "How can organizations manage shadow IT?",
+    "answer": "[To be populated from KB retrieval for: How can organizations manage shadow IT?]",
+    "sources": [
+      "ENISA"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "organizations",
+      "manage",
+      "shadow"
+    ]
+  },
+  {
+    "id": "faq_039",
+    "topic": "Zero Trust Architecture",
+    "question": "What is Zero Trust Architecture?",
+    "answer": "[To be populated from KB retrieval for: What is Zero Trust Architecture?]",
+    "sources": [
+      "NIST SP 800-207"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "zero",
+      "trust",
+      "architecture"
+    ]
+  },
+  {
+    "id": "faq_040",
+    "topic": "Zero Trust Architecture",
+    "question": "What are the core principles of Zero Trust?",
+    "answer": "[To be populated from KB retrieval for: What are the core principles of Zero Trust?]",
+    "sources": [
+      "NIST SP 800-207"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "core",
+      "principles",
+      "zero",
+      "trust"
+    ]
+  },
+  {
+    "id": "faq_041",
+    "topic": "Zero Trust Architecture",
+    "question": "How do I implement Zero Trust?",
+    "answer": "[To be populated from KB retrieval for: How do I implement Zero Trust?]",
+    "sources": [
+      "NIST SP 800-207"
+    ],
+    "difficulty": "Beginner",
+    "keywords": [
+      "implement",
+      "zero",
+      "trust"
+    ]
+  }
+]

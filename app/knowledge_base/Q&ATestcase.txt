@@ -1,0 +1,276 @@
+1. What is cybersecurity?
+
+To protect systems, data, and networks from attacks.
+
+2. What is the main cause of cyber incidents globally?
+
+Human error.
+
+3. Name two examples of unsafe human behaviors.
+
+Phishing clicks, weak passwords.
+
+4. What is data leakage?
+
+When sensitive information is shared or exposed accidentally.
+
+5. Why is cybersecurity awareness important?
+
+To help people avoid common mistakes that lead to cyber attacks.
+
+6. What is a cyber threat?
+
+Anything that can harm data or systems.
+
+7. What is a data breach?
+
+Unauthorized access to private or sensitive data.
+
+8. What does GDPR relate to?
+
+Data protection and privacy.
+
+9. What does ISO 27001 focus on?
+
+Information security management.
+
+10. What is social engineering?
+
+Tricking people into giving information.
+
+11. What is a cybersecurity culture?
+
+A workplace environment where people follow safe practices.
+
+12. Why do attackers target humans?
+
+People are easier to trick than systems.
+
+13. What is “shadow IT”?
+
+Using unapproved apps or tools without permission.
+
+14. What is “zero trust”?
+
+Never trust, always verify every access request.
+
+15. What is incident reporting?
+
+Notifying the right team when something suspicious happens.
+
+16. Name a strong password habit.
+
+Using long, unique passwords.
+
+17. What is MFA?
+
+An extra security step requiring more than a password.
+
+18. Why is safe browsing important?
+
+To avoid malware and phishing sites.
+
+19. What is ransomware?
+
+Malware that locks your data until you pay money.
+
+20. What is BYOD?
+
+Bring Your Own Device (using personal devices for work).
+51. Name one UK cybersecurity authority mentioned.
+
+NCSC.
+
+52. Who provides US cybersecurity guidance?
+
+CISA.
+
+53. What document guides incident response?
+
+NIST SP 800-61.
+
+54. What topic covers phone-based scams?
+
+Smishing.
+
+55. What topic teaches about data privacy rules?
+
+GDPR.
+
+56. What topic teaches storing only necessary information?
+
+Data Minimization.
+
+57. What guides authentication best practices?
+
+NIST password guidelines.
+
+58. What teaches how to dispose data safely?
+
+Secure disposal & retention.
+
+59. What covers device rules for personal phones at work?
+
+BYOD Policy.
+
+60. What teaches about partner/company risks?
+
+Supply-chain security.
+
+61. What is cloud security concerned with?
+
+Protecting cloud-based services.
+
+62. What is a common MFA method?
+
+Text message code or authenticator app.
+
+63. Why is accountability important in GDPR?
+
+It ensures organizations handle data responsibly.
+
+64. What is secure retention?
+
+Keeping data only as long as needed.
+
+65. What is the goal of Zero Trust?
+
+Reduce unauthorized access.
+
+66. What is incident response used for?
+
+Handling cyber events effectively.
+
+67. Why is phishing dangerous?
+
+It steals personal or sensitive information.
+
+68. What does the ICO regulate?
+
+UK data protection.
+
+69. Why is supply-chain security important?
+
+Partners and vendors can be attack targets too.
+
+70. What affects cloud security?
+
+Misconfigurations and weak passwords.
+71. What is the purpose of the project?
+
+To build an AI cybersecurity awareness chatbot.
+
+72. Who is the chatbot for?
+
+ABC Tech employees and students.
+
+73. What technology does the chatbot use?
+
+NLP (Natural Language Processing).
+
+74. What will the chatbot retrieve info from?
+
+A structured knowledge base.
+
+75. Why are interactive quizzes included?
+
+To reinforce learning.
+
+76. What will user testing measure?
+
+Usability, accuracy, and effectiveness.
+
+77. What date was the project document created?
+
+1st November 2025.
+
+78. Who prepared the project?
+
+TechGuard AI Team.
+
+79. What is one deliverable?
+
+Chatbot prototype.
+
+80. What is one project constraint?
+
+Resources/time limitations.
+
+81. What is one assumption?
+
+Users will engage with the chatbot.
+
+82. What is success measured by?
+
+Improved user cybersecurity awareness.
+
+83. Which phase checks performance?
+
+User testing and evaluation.
+
+84. What are conversation flows?
+
+Chatbot paths for user interaction.
+
+85. What are intents?
+
+User purposes the bot understands.
+
+86. What are entities?
+
+Keywords the bot extracts.
+
+87. What is NOT a deliverable?
+
+Full enterprise deployment.
+
+88. Who benefits from the chatbot?
+
+Employees and students at ABC Tech.
+
+89. What does the project NOT include?
+
+Penetration testing.
+
+90. Where does the knowledge base draw info from?
+
+NCSC, CISA, NIST, ENISA, ICO.
+91. What should you do if an email seems suspicious?
+
+Do not click — report it.
+
+92. Should passwords be reused?
+
+No.
+
+93. What should you check on websites before entering data?
+
+HTTPS lock symbol.
+
+94. What should you do if you lose a work device?
+
+Report immediately.
+
+95. Is cyber safety only IT’s job?
+
+No — everyone is responsible.
+
+96. What should you do with sensitive files?
+
+Store them securely.
+
+97. Should personal USB sticks be used at work?
+
+No, avoid them.
+
+98. What is the safest way to verify a message?
+
+Contact the sender through a trusted method.
+
+99. What helps protect accounts the most?
+
+MFA.
+
+100. What should you do if you think you clicked a bad link?
+
+Report it right away to IT/security.

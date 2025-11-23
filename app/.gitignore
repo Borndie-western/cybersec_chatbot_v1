@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv*/
+.env/
+
+# Chroma DB + cache
+chroma_db/
+app/chroma_db/
+*.duckdb
+*.parquet
+
+# Node/React
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
